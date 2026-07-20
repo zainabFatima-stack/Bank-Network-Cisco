@@ -1,3 +1,4 @@
+
 # 🏦 SmartBank Network Infrastructure & ATM Management System
 
 A complete enterprise-level Bank Management Network designed in Cisco Packet Tracer featuring:
@@ -291,7 +292,9 @@ This project demonstrates:
 - Banking Infrastructure Simulation
 
 ---
-
+<img width="1279" height="720" alt="WhatsApp Image 2026-07-16 at 5 46 00 PM" src="https://github.com/user-attachments/assets/a29b554a-985e-4a5f-b492-c6a9acb55d38" />
+<img width="1279" height="720" alt="WhatsApp Image 2026-07-16 at 5 47 56 PM" src="https://github.com/user-attachments/assets/d2d5b03d-6e58-46c7-b8fe-fe79561fb4a7" />
+<img width="853" height="718" alt="WhatsApp Image 2026-07-16 at 5 25 15 PM" src="https://github.com/user-attachments/assets/49d41874-a471-4992-a991-cb91cffce324" />
 # 👩‍💻 Author
 
 Zainab Fatima
